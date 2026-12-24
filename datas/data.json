@@ -1,90 +1,126 @@
 {
   "menu": {
     "ao": {
-        "name": "americano",
-        "prices": {"r": 15000, "l": 20000}
+      "name": "americano",
+      "prices": {
+        "r": 15000,
+        "l": 20000
+      }
     },
     "lgbk": {
-        "name": "long black",
-        "prices": {"r": 16000, "l": 21000}
+      "name": "long black",
+      "prices": {
+        "r": 16000,
+        "l": 21000
+      }
     },
     "cl": {
-        "name": "caffe latte",
-        "prices": {"r": 20000, "l": 25000}
+      "name": "caffe latte",
+      "prices": {
+        "r": 20000,
+        "l": 25000
+      }
     },
     "capp": {
-        "name": "cappuccino",
-        "prices": {"r": 20000, "l": 25000}
+      "name": "cappuccino",
+      "prices": {
+        "r": 20000,
+        "l": 25000
+      }
     },
     "fw": {
-        "name": "flat white",
-        "prices": {"r": 22000, "l": 27000}
+      "name": "flat white",
+      "prices": {
+        "r": 22000,
+        "l": 27000
+      }
     },
     "bs": {
-        "name": "brown sugar",
-        "prices": {"r": 18000, "l": 22000}
+      "name": "brown sugar",
+      "prices": {
+        "r": 18000,
+        "l": 22000
+      }
     },
     "mc": {
-        "name": "milk coffee",
-        "prices": {"r": 18000, "l": 23000}
+      "name": "milk coffee",
+      "prices": {
+        "r": 18000,
+        "l": 23000
+      }
     },
     "btr": {
-        "name": "butterscotch",
-        "prices": {"r": 22000, "l": 27000}
+      "name": "butterscotch",
+      "prices": {
+        "r": 22000,
+        "l": 27000
+      }
     },
     "crm": {
-        "name": "caramel macchiato",
-        "prices": {"r": 24000, "l": 39000}
+      "name": "caramel macchiato",
+      "prices": {
+        "r": 24000,
+        "l": 39000
+      }
     },
     "vl": {
-        "name": "vanilla latte",
-        "prices": {"r": 22000, "l": 27000}
+      "name": "vanilla latte",
+      "prices": {
+        "r": 22000,
+        "l": 27000
+      }
     },
     "hz": {
-        "name": "hazelnut latte",
-        "prices": {"r": 22000, "l": 27000}
+      "name": "hazelnut latte",
+      "prices": {
+        "r": 22000,
+        "l": 27000
+      }
     },
     "scl": {
-        "name": "salted caramel latte",
-        "prices": {"r": 24000, "l": 29000}
+      "name": "salted caramel latte",
+      "prices": {
+        "r": 24000,
+        "l": 29000
+      }
     }
   },
   "tables": {
     "d1": {
-        "capacity": 2,
-        "is_available": true
+      "capacity": 2,
+      "is_available": true
     },
     "d2": {
-        "capacity": 2,
-        "is_available": false
+      "capacity": 2,
+      "is_available": true
     },
     "d3": {
-        "capacity": 2,
-        "is_available": false
+      "capacity": 2,
+      "is_available": false
     },
     "d4": {
-        "capacity": 2,
-        "is_available": false
+      "capacity": 2,
+      "is_available": false
     },
     "d5": {
-        "capacity": 2,
-        "is_available": false
+      "capacity": 2,
+      "is_available": false
     },
     "e1": {
-        "capacity": 4,
-        "is_available": false
+      "capacity": 4,
+      "is_available": false
     },
     "e2": {
-        "capacity": 4,
-        "is_available": false
+      "capacity": 4,
+      "is_available": false
     },
     "e3": {
-        "capacity": 4,
-        "is_available": false
+      "capacity": 4,
+      "is_available": false
     },
     "e4": {
-        "capacity": 4,
-        "is_available": false
+      "capacity": 4,
+      "is_available": true
     }
   },
   "config": {
