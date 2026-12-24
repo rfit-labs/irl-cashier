@@ -3,6 +3,7 @@ from datetime import datetime
 from menu import get_menu_item, is_valid_code, is_valid_size, show_menu
 from order import add_to_cart, calculate_totals, set_paperbag_qty, show_cart
 from payment import process_payment
+from report import handle_sales_summary
 from storage import get_next_order_id, load_data, save_order
 from table import clear_table, select_table, show_tables
 
@@ -189,6 +190,7 @@ def main() -> None:
         print("=== KOPI CASHIER ===")
         print("1. Buat Order Baru")
         print("2. Kelola Meja")
+        print("3. Riwayat & Rekap Penjualan Harian")
         print("0. Keluar")
 
         choice = input("Pilih menu: ").strip()
@@ -196,6 +198,8 @@ def main() -> None:
             handle_order(data)
         elif choice == "2":
             handle_tables(data)
+        elif choice == "3":
+            handle_sales_summary()
         elif choice == "0":
             print("Program selesai. Sampai jumpa!")
             break
