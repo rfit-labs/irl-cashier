@@ -18,6 +18,20 @@ def save_data(data: dict) -> None:
         json.dump(data, f, indent=2)
 
 
+def get_next_order_id() -> int:
+    """Mengambil order_id berikutnya secara increment dari orders.json."""
+    if not ORDERS_FILE.exists():
+        return 1
+
+    with open(ORDERS_FILE, "r", encoding="utf-8") as f:
+        orders = json.load(f)
+
+    if not orders:
+        return 1
+
+    return orders[-1].get("order_id", len(orders)) + 1
+
+
 def save_order(order_record: dict) -> None:
     """Menambahkan riwayat transaksi ke data/order_history.json."""
     if ORDERS_FILE.exists():

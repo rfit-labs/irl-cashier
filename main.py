@@ -3,7 +3,7 @@ from datetime import datetime
 from menu import get_menu_item, is_valid_code, is_valid_size, show_menu
 from order import add_to_cart, calculate_totals, set_paperbag_qty, show_cart
 from payment import process_payment
-from storage import load_data, save_order
+from storage import get_next_order_id, load_data, save_order
 from table import clear_table, select_table, show_tables
 
 
@@ -17,6 +17,7 @@ def print_receipt(order_record: dict) -> None:
     print(f"{'IRL COFFEE':^40}")
     print(f"{'Jl. Kramat Raya No. 12, Jakarta':^40}")
     print("=" * 40)
+    print(f"Order ID  : #{order_record['order_id']:04d}")
     print(f"Pelanggan : {order_record['customer_name']}")
     print(f"Waktu     : {order_record['timestamp']}")
     print(f"Meja      : {table_label}")
@@ -149,6 +150,7 @@ def handle_order(data: dict) -> None:
         select_table(data, selected_table)
 
     order_record = {
+        "order_id": get_next_order_id(),
         "customer_name": customer_name,
         "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
         "table": selected_table,
