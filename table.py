@@ -38,3 +38,22 @@ def clear_table(data: dict, name: str) -> bool:
     save_data(data)
     return True
 
+
+def handle_tables(data: dict) -> None:
+    # Alur pengelolaan status meja.
+    while True:
+        show_tables(data["tables"])
+        print("1. Kosongkan meja (Clear)")
+        print("0. Kembali ke menu utama")
+
+        choice = input("Pilih aksi: ").strip()
+        if choice == "0":
+            return
+        if choice == "1":
+            name = input("Masukkan nama meja yang dikosongkan: ").strip().lower()
+            if clear_table(data, name):
+                print(f"Meja {name.upper()} berhasil dikosongkan.")
+            else:
+                print(f"Meja '{name}' tidak ditemukan atau sudah dalam keadaan kosong.")
+        else:
+            print("Pilihan tidak valid.")
