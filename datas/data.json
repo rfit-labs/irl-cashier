@@ -96,11 +96,11 @@
     },
     "d3": {
       "capacity": 2,
-      "is_available": false
+      "is_available": true
     },
     "d4": {
       "capacity": 2,
-      "is_available": false
+      "is_available": true
     },
     "d5": {
       "capacity": 2,
@@ -116,7 +116,7 @@
     },
     "e3": {
       "capacity": 4,
-      "is_available": false
+      "is_available": true
     },
     "e4": {
       "capacity": 4,

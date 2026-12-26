@@ -1,1 +1,200 @@
-[]
+[
+  {
+    "order_id": 1,
+    "customer_name": "Guest",
+    "timestamp": "2026-12-24 14:33:51",
+    "table": null,
+    "items": [
+      {
+        "code": "ao",
+        "name": "americano",
+        "size": "l",
+        "price": 20000,
+        "qty": 2
+      },
+      {
+        "code": "paperbag",
+        "name": "paperbag",
+        "size": "-",
+        "price": 2000,
+        "qty": 1
+      }
+    ],
+    "totals": {
+      "subtotal": 42000,
+      "discount": 4000,
+      "service_charge": 1900,
+      "tax": 1995,
+      "grand_total": 41895
+    },
+    "payment": {
+      "method": "qris",
+      "amount_paid": 41895,
+      "change": 0
+    }
+  },
+  {
+    "order_id": 2,
+    "customer_name": "andi",
+    "timestamp": "2026-12-24 14:35:01",
+    "table": "e4",
+    "items": [
+      {
+        "code": "lgbk",
+        "name": "long black",
+        "size": "l",
+        "price": 21000,
+        "qty": 2
+      },
+      {
+        "code": "capp",
+        "name": "cappuccino",
+        "size": "r",
+        "price": 20000,
+        "qty": 1
+      },
+      {
+        "code": "vl",
+        "name": "vanilla latte",
+        "size": "l",
+        "price": 27000,
+        "qty": 4
+      }
+    ],
+    "totals": {
+      "subtotal": 170000,
+      "discount": 12000,
+      "service_charge": 7900,
+      "tax": 8295,
+      "grand_total": 174195
+    },
+    "payment": {
+      "method": "cash",
+      "amount_paid": 200000,
+      "change": 25805
+    }
+  },
+  {
+    "order_id": 3,
+    "customer_name": "andi",
+    "timestamp": "2026-12-24 14:35:24",
+    "table": null,
+    "items": [
+      {
+        "code": "ao",
+        "name": "americano",
+        "size": "r",
+        "price": 15000,
+        "qty": 1
+      },
+      {
+        "code": "paperbag",
+        "name": "paperbag",
+        "size": "-",
+        "price": 2000,
+        "qty": 1
+      }
+    ],
+    "totals": {
+      "subtotal": 17000,
+      "discount": 0,
+      "service_charge": 850,
+      "tax": 892,
+      "grand_total": 18742
+    },
+    "payment": {
+      "method": "qris",
+      "amount_paid": 18742,
+      "change": 0
+    }
+  },
+  {
+    "order_id": 4,
+    "customer_name": "agus",
+    "timestamp": "2026-12-24 14:56:27",
+    "table": "d1",
+    "items": [
+      {
+        "code": "ao",
+        "name": "americano",
+        "size": "r",
+        "price": 15000,
+        "qty": 4
+      },
+      {
+        "code": "fw",
+        "name": "flat white",
+        "size": "l",
+        "price": 27000,
+        "qty": 2
+      },
+      {
+        "code": "ao",
+        "name": "americano",
+        "size": "l",
+        "price": 20000,
+        "qty": 2
+      },
+      {
+        "code": "paperbag",
+        "name": "paperbag",
+        "size": "-",
+        "price": 2000,
+        "qty": 4
+      }
+    ],
+    "totals": {
+      "subtotal": 162000,
+      "discount": 8000,
+      "service_charge": 7700,
+      "tax": 8085,
+      "grand_total": 169785
+    },
+    "payment": {
+      "method": "cash",
+      "amount_paid": 200000,
+      "change": 30215
+    }
+  },
+  {
+    "order_id": 5,
+    "customer_name": "joko",
+    "timestamp": "2026-12-26 15:13:25",
+    "table": null,
+    "items": [
+      {
+        "code": "ao",
+        "name": "americano",
+        "size": "r",
+        "price": 15000,
+        "qty": 2
+      },
+      {
+        "code": "mc",
+        "name": "milk coffee",
+        "size": "l",
+        "price": 23000,
+        "qty": 6
+      },
+      {
+        "code": "paperbag",
+        "name": "paperbag",
+        "size": "-",
+        "price": 2000,
+        "qty": 1
+      }
+    ],
+    "totals": {
+      "subtotal": 170000,
+      "discount": 0,
+      "service_charge": 8500,
+      "tax": 8925,
+      "grand_total": 187425
+    },
+    "payment": {
+      "method": "qris",
+      "amount_paid": 187425,
+      "change": 0
+    }
+  }
+]
