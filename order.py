@@ -11,12 +11,12 @@ PAPERBAG_KEY = ("paperbag", "-")
 
 
 def is_thursday() -> bool:
-    """Cek apakah hari ini Kamis (Monday=0, Thursday=3). Kompleksitas: O(1)."""
+    # Cek apakah hari ini Kamis (Monday=0, Thursday=3). Kompleksitas: O(1).
     return datetime.now().weekday() == 3
 
 
 def add_to_cart(cart: dict, item: dict, qty: int = 1) -> None:
-    """Menambah item menu ke keranjang atau menambah qty jika sudah ada. Kompleksitas: O(1)."""
+    # Menambah item menu ke keranjang atau menambah qty jika sudah ada. Kompleksitas: O(1).
     if qty <= 0:
         return
 
@@ -34,7 +34,7 @@ def add_to_cart(cart: dict, item: dict, qty: int = 1) -> None:
 
 
 def set_paperbag_qty(cart: dict, config: dict, qty: int) -> None:
-    """Mengatur jumlah paperbag secara manual di dalam cart (mulai dari 0). Kompleksitas: O(1)."""
+    # Mengatur jumlah paperbag secara manual di dalam cart (mulai dari 0). Kompleksitas: O(1).
     if qty < 0:
         return
 
@@ -52,7 +52,7 @@ def set_paperbag_qty(cart: dict, config: dict, qty: int) -> None:
 
 
 def show_cart(cart: dict) -> None:
-    """Menampilkan isi keranjang belanja. Kompleksitas: O(k), k = jumlah item unik."""
+    # Menampilkan isi keranjang belanja. Kompleksitas: O(k), k = jumlah item unik.
     if not cart:
         print("\nKeranjang masih kosong.\n")
         return
@@ -77,10 +77,8 @@ def calculate_totals(
     config: dict,
     apply_thursday_discount: bool | None = None,
 ) -> dict:
-    """Menghitung subtotal (termasuk paperbag), diskon Kamis (L), service charge, pajak, dan total.
-
-    Kompleksitas: O(k), dengan k = jumlah jenis item unik di keranjang.
-    """
+    # Menghitung subtotal (termasuk paperbag), diskon Kamis (L), service charge, pajak, dan total.
+    # Kompleksitas: O(k), dengan k = jumlah jenis item unik di keranjang.
     if apply_thursday_discount is None:
         apply_thursday_discount = is_thursday()
 
